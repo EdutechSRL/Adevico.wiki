@@ -1,1 +1,1 @@
-Adevico è un progetto di Edutech srl |C/O Polo Tecnologico Via Solteri,38 | 38121 Trento |TEL. +39 0461 1865865 |info@edutech.it
+Adevico è un progetto di [Edutech srl ](www.edutech.it)
